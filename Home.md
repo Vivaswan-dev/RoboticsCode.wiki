@@ -6,4 +6,6 @@ Since we were unable to connect Visual Studio Code to our robot, we decided we c
 
 Here is our link to the presentation about the robot: https://docs.google.com/presentation/d/1qzzj08-wfYB4VnrCAQipXZx23kp7HBC0z0LOYsh-DC4/edit?usp=sharing
 
+Here is a link to our eraser.io project. We used this to brainstorm ideas: https://app.eraser.io/workspace/QR3Pslr0IQvKMeOdFVzQ?origin=share
+
 We would love to hear feedback!
