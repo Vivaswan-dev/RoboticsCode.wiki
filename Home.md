@@ -1,4 +1,4 @@
-Welcome to our APL STEM Academy Robotics Team! Our team comprises of Vivaswan, Peter, Aditya, ____, and ____. 
+Welcome to our APL STEM Academy Robotics Team! Our team comprises of Vivaswan, Peter, Aditya, Ethan, and ____. 
 
 We used GitHub to share our arduino code with each other. We also used Visual Studio Code as our programming base to commit & push files onto GitHub. 
 
